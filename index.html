@@ -17,7 +17,7 @@
 <helmet>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=PT+Serif:ital,wght@0,400;0,700;1,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=PT+Serif:ital,wght@0,400;0,700;1,400&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
 <style>
 body{margin:0;background:#fcfcfa;font-family:system-ui,sans-serif}
 @keyframes ticker-scroll{from{transform:translateX(0);}to{transform:translateX(-33.3334%);}}
@@ -25,7 +25,8 @@ body{margin:0;background:#fcfcfa;font-family:system-ui,sans-serif}
 @keyframes link-flash{0%,100%{opacity:1}50%{opacity:0.5}}
 .ticker-link{color:oklch(9% 0 0);text-decoration:none;display:inline-block;pointer-events:auto;padding:0 20px;}
 .ticker-link:hover{color:#e0263b;}
-.ticker-track{animation:ticker-scroll 14.667s linear infinite;}
+.ticker-track{animation:ticker-scroll 17.8s linear infinite;}
+@media (prefers-reduced-motion: reduce){.ticker-track{animation:none;}}
 .ticker-track.ticker-track--static{animation-play-state:paused;}
 .ticker-outer:hover .ticker-track:not(.ticker-track--static){animation-play-state:paused;}
 .mreže-link{display:flex;flex-direction:column;justify-content:center;align-items:center;width:176px;height:64px;border:2px solid oklch(9% 0 0);text-decoration:none;color:oklch(9% 0 0);font-family:'Space Mono',monospace;text-align:center;box-shadow:3px 3px 0 oklch(9% 0 0);}
@@ -35,7 +36,7 @@ body{margin:0;background:#fcfcfa;font-family:system-ui,sans-serif}
 .nav-link:hover{color:#e0263b;}
 </style>
 <!-- Privacy-friendly analytics by Plausible -->
-<script async src="https://plausible.io/js/pa-ERoZCx1njDc45qK0ya8rc.js"></script>
+<script async="" src="https://plausible.io/js/pa-ERoZCx1njDc45qK0ya8rc.js"></script>
 <script>
   window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};
   plausible.init()
@@ -64,13 +65,13 @@ body{margin:0;background:#fcfcfa;font-family:system-ui,sans-serif}
 <div class="ticker-outer" style="border-top:2px dashed oklch(9% 0 0);border-bottom:2px dashed oklch(9% 0 0);overflow:hidden;white-space:nowrap;padding:10px 0;font-family:'Space Mono',monospace;font-weight:700;font-size:13px;letter-spacing:0.05em;text-transform:uppercase;width:100%;">
 <div ref="{{ tickerRef }}" class="{{ tickerTrackClass }}" style="display:inline-flex;">
 <div class="ticker-group" style="display:inline-flex;flex-shrink:0;">
-<a href="https://www.izvansvakekontrole.com" class="ticker-link">♠ IZVAN SVAKE KONTROLE</a><a href="https://www.subvert.fm/popik" class="ticker-link">♠&nbsp;POPIK</a><a href="https://onajkojikuca.com" class="ticker-link">♠ ONAJ KOJI KUCA</a><a href="https://www.instagram.com/arnelsaricsharan" class="ticker-link">♠&nbsp;TRKADŽIJA</a><a href="https://www.onajkojikuca.com/pank-trepezarija/" class="ticker-link">♠ PANK TREPEZARIJA</a>
+<a href="https://www.izvansvakekontrole.com" class="ticker-link">♠ IZVAN SVAKE KONTROLE</a><a href="https://www.subvert.fm/popik" class="ticker-link">♠&nbsp;POPIK</a><a href="https://onajkojikuca.com" class="ticker-link">♠ ONAJ KOJI KUCA</a><a href="https://www.izvansvakekontrole.com" class="ticker-link" aria-hidden="true" tabindex="-1">♠ IZVAN SVAKE KONTROLE</a><a href="https://www.subvert.fm/popik" class="ticker-link" aria-hidden="true" tabindex="-1">♠&nbsp;POPIK</a><a href="https://onajkojikuca.com" class="ticker-link" aria-hidden="true" tabindex="-1">♠ ONAJ KOJI KUCA</a>
 </div>
 <div class="ticker-group" aria-hidden="true" style="display:inline-flex;flex-shrink:0;">
-<a href="https://www.izvansvakekontrole.com" class="ticker-link">♠ IZVAN SVAKE KONTROLE</a><a href="https://www.subvert.fm/popik" class="ticker-link">♠&nbsp;POPIK</a><a href="https://onajkojikuca.com" class="ticker-link">♠ ONAJ KOJI KUCA</a><a href="https://www.instagram.com/arnelsaricsharan" class="ticker-link">♠&nbsp;TRKADŽIJA</a><a href="https://www.onajkojikuca.com/pank-trepezarija/" class="ticker-link">♠ PANK TREPEZARIJA</a>
+<a href="https://www.izvansvakekontrole.com" class="ticker-link" tabindex="-1">♠ IZVAN SVAKE KONTROLE</a><a href="https://www.subvert.fm/popik" class="ticker-link" tabindex="-1">♠&nbsp;POPIK</a><a href="https://onajkojikuca.com" class="ticker-link" tabindex="-1">♠ ONAJ KOJI KUCA</a><a href="https://www.izvansvakekontrole.com" class="ticker-link" tabindex="-1">♠ IZVAN SVAKE KONTROLE</a><a href="https://www.subvert.fm/popik" class="ticker-link" tabindex="-1">♠&nbsp;POPIK</a><a href="https://onajkojikuca.com" class="ticker-link" tabindex="-1">♠ ONAJ KOJI KUCA</a>
 </div>
 <div class="ticker-group" aria-hidden="true" style="display:inline-flex;flex-shrink:0;">
-<a href="https://www.izvansvakekontrole.com" class="ticker-link">♠ IZVAN SVAKE KONTROLE</a><a href="https://www.subvert.fm/popik" class="ticker-link">♠&nbsp;POPIK</a><a href="https://onajkojikuca.com" class="ticker-link">♠ ONAJ KOJI KUCA</a><a href="https://www.instagram.com/arnelsaricsharan" class="ticker-link">♠&nbsp;TRKADŽIJA</a><a href="https://www.onajkojikuca.com/pank-trepezarija/" class="ticker-link">♠ PANK TREPEZARIJA</a>
+<a href="https://www.izvansvakekontrole.com" class="ticker-link" tabindex="-1">♠ IZVAN SVAKE KONTROLE</a><a href="https://www.subvert.fm/popik" class="ticker-link" tabindex="-1">♠&nbsp;POPIK</a><a href="https://onajkojikuca.com" class="ticker-link" tabindex="-1">♠ ONAJ KOJI KUCA</a><a href="https://www.izvansvakekontrole.com" class="ticker-link" tabindex="-1">♠ IZVAN SVAKE KONTROLE</a><a href="https://www.subvert.fm/popik" class="ticker-link" tabindex="-1">♠&nbsp;POPIK</a><a href="https://onajkojikuca.com" class="ticker-link" tabindex="-1">♠ ONAJ KOJI KUCA</a>
 </div>
 </div>
 </div>
@@ -99,10 +100,6 @@ body{margin:0;background:#fcfcfa;font-family:system-ui,sans-serif}
 <span style="font-size:10px;opacity:0.7;margin-top:3px;">{{ link.handle }}</span>
 </a>
 </sc-for>
-<div style="display:flex;flex-direction:column;justify-content:center;align-items:center;width:176px;height:64px;background:oklch(9% 0 0);color:oklch(99% 0.002 90);font-family:'Space Mono',monospace;text-align:center;transform:rotate(-1.5deg);box-shadow:3px 3px 0 oklch(9% 0 0 / 0.4);">
-<span style="font-size:11px;font-weight:700;letter-spacing:0.05em;">⚠ NEMAM</span>
-<span style="font-size:11px;font-weight:700;letter-spacing:0.05em;margin-top:2px;">TWITTER I TIKTOK</span>
-</div>
 </div>
 </div>
 
@@ -116,6 +113,7 @@ body{margin:0;background:#fcfcfa;font-family:system-ui,sans-serif}
 
 </div>
 <a href="https://buddhaletina.beehiiv.com/subscribe" target="_blank" rel="noopener" style="display:{{ ctaPortalDisplay }};position:absolute;top:{{ ctaPos.top }}px;left:{{ ctaPos.left }}px;width:{{ ctaPos.width }}px;height:{{ ctaPos.height }}px;align-items:center;justify-content:center;gap:8px;background:#e0263b;color:oklch(99% 0.002 90);text-decoration:none;font-family:'Space Mono',monospace;font-weight:700;font-size:13px;letter-spacing:0.06em;text-transform:uppercase;padding:12px 20px;border:2px solid oklch(9% 0 0);box-shadow:3px 3px 0 oklch(9% 0 0);transform:rotate(-0.6deg);box-sizing:border-box;z-index:20;">✉ Pretplata na NJUZETER</a>
+</x-dc>
 <script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1280,&quot;height&quot;:1000},&quot;accentColor&quot;:{&quot;editor&quot;:&quot;color&quot;,&quot;default&quot;:&quot;#e0263b&quot;,&quot;options&quot;:[&quot;#e0263b&quot;,&quot;#2fae4e&quot;,&quot;#e0a622&quot;],&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Style&quot;},&quot;motionEnabled&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Style&quot;},&quot;darkDefault&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:false,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Style&quot;}}">
 class Component extends DCLogic {
   tickerRef = React.createRef();
@@ -125,10 +123,8 @@ class Component extends DCLogic {
     sent: false,
     ctaPos: { top: 0, left: 0, width: 0, height: 0 },
     links: [
-      { label: 'INSTAGRAM', handle: '@arnelsaricsharan', url: 'https://www.instagram.com/arnelsaricsharan' },
+      { label: 'INSTAGRAM', handle: '@buddhaletina', url: 'https://www.instagram.com/buddhaletina' },
       { label: 'FACEBOOK', handle: 'buddhaletina', url: 'https://www.facebook.com/buddhaletina' },
-      { label: 'BLUESKY', handle: 'arnelsaric.com', url: 'https://mu.social/profile/arnelsaric.com' },
-      { label: 'MASTODON', handle: '@sharan@metalhead.club', url: 'https://metalhead.club/@sharan' },
       { label: 'BANDCAMP', handle: 'sharan.bandcamp.com', url: 'https://sharan.bandcamp.com' },
     ],
     posts: [
